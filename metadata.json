@@ -1,0 +1,5 @@
+{
+  "name": "Copy of FlashFact",
+  "description": "An AI-powered fact-checking tool. Enter a news claim or statement, and FlashFact will analyze it against reliable sources to determine its veracity, providing a clear verdict and a summary of its findings.",
+  "requestFramePermissions": []
+}
